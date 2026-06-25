@@ -1,0 +1,55 @@
+Fundamentos 
+
+GHERKIN 
+
+ele escreve uma certa história:
+
+Como um aluno
+Eu quero aprender a ultilizar o Cumcumber
+Para que eu possa automatizar critérios de aceitação
+
+1- desta historia ela indetifica quem vai ser beneficiado com esta história.
+2- indica o que de fato deve ser feito para que a historia seja considerada concluída.
+3- e depois na ultima linha indica o que eu ganho com a implementação desta história.
+
+a segunda linha da mais destaque por que ela indica o que deve ser feito!
+
+a terceira linha ainda e mais inportante por que ela faz um certo sentido que pode subestituir a 1 linha do tipo: 
+
+Para que eu possa automatizar critérios de aceitação -- Como um aluno -- Eu quero aprender a ultilizar o Cumcumber.    
+
+	"se você não consegue dizer o valor de uma história pense muito bem se ela é realmente nescessária!"
+
+
+depois que temos "esta história" 
+
+critério : executar uma especificação .
+
+o teste irá passar se você escrever a especificação de forma correta e executá-la
+
+
+ uma linguegem simples e que ajuda a nos estruturamos melhor nossos cenários : é o GHERKIN (tambem e um tipo de pepino)
+essa tal linguagem ajuda a estruturar os nossos cenários de tal forma que a especificação continuará em linguagem natural 
+perfeitamente legivel para todos os integrantes da equipe e tambem poderei criar um teste automatizado apartir dela! .
+
+adaptando a linguegem anterior a GHERKIN 
+
+
+Dado que criei o arquivo corretamente
+Quando executá-lo
+Então a especificação deve finalizar com sucesso
+
+
+============================================================================================================================
+
+Dado passo inicial do teste
+
+Quando indica a ação que eu quero executar
+
+Então o que deve ter acontecido ao final deste cenário
+
+o quando e a ponte entre o DADO  e o ENTÃO.
+
+uma dica sobre a criação dos cenários :
+1 as linguagem de Gherkin em um cenários precisam ser objetivas!
+2 deixar todos os cenários independentes.
