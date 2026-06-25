@@ -1,0 +1,24 @@
+Introdução
+
+o Professor começa falando no curso que eu vou aprender sobre o BDD (fala sobre o comportamento do aplicação e as nescessidades do usuário.) ele fala que o BDD  e o cumcumber tem algumas diferenças.
+
+BDD 
+
+origem : uma engenheiro chamado DANOTH ele estava insatisfeito com a forma de desenvolvimento de testes, ele decidiu focar na funcionalidade ao inves dos projetos unitarios do sistema. entao em 2003 danoth criou o BDD  behavior Driven Development.
+ou (Desenvolvimento guiado por comportamento)
+codigo do bdd que se chama "especificação viva ou especificação executável" .
+
+DDD (Domen Driven Design) 
+
+
+=================================================================================================================================
+
+Cumcumber ele é um framework criado para automatizar testes de aceitação que normalmente criamos atraves do BDD
+cumcumber(pepino) de terceiros a historia e que o criador estava procurando o nome que chamasse atenção, então perguntou a sua esposa um nome interessante para dar ao framework e ela disse "pepino" !
+
+cumcumber e apenas uma ferramenta.
+
+ele fala BDD e a metodologia e um conjunto de conceitos de valores.
+
+=================================================================================================================================
+
