@@ -1,6 +1,6 @@
 # BDD-Cumcumber-em-Java
 
-[ ] Introdução.
+[X] Introdução.
 [ ] Fundamentos.
 [ ] BDD com Testes Unitários.
 [ ] Cumcumber com Selenium (Testes funcionais).
